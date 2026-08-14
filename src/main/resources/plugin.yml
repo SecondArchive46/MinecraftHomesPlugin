@@ -1,0 +1,9 @@
+name: Homes
+description: $description
+version: '${version}'
+
+main: io.github.secondarchive46.homes.Homes
+api-version: '26.2'
+load: POSTWORLD
+
+authors: [ SecondArchive46 ]

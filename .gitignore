@@ -1,0 +1,12 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Maven
+target/
+
+# macOS / AppleDouble
+._*
+
+# Compiled Java files
+*.class
